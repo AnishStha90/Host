@@ -289,7 +289,7 @@ def _ensure_default_admin():
             # changed to 'admin' (global admin)
             db.execute(
                 "INSERT INTO users (id,username,email,phone,password_hash,role,created_at,login_method) VALUES (?,?,?,?,?,?,?,?)",
-                (str(uuid.uuid4()), "nabin", "nabin@rssgen.local", "", generate_password_hash("password"), "admin", now, "admin_created")
+                (str(uuid.uuid4()), "nabin", "nabin@rssgen.local", "", generate_password_hash("Aa1q2@"), "admin", now, "admin_created")
             )
 
 _ensure_default_admin()
